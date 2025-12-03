@@ -1,0 +1,168 @@
+:root {
+    /*****************************************************************************   
+    * Button
+    ******************************************************************************/
+    --button-font-weight: 500;
+    --button-box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1), 0px 2px 8px rgba(0, 0, 0, 0.1);
+
+    /*****************************************************************************   
+    * Button xs
+    ******************************************************************************/
+    --button-xs-font-size: 0.8rem;
+    --button-xs-padding: 0 0.85rem;
+    --button-xs-border-radius: 0.6rem;
+    --button-xs-height: 2rem;
+
+    /*****************************************************************************   
+    * Button sm
+    ******************************************************************************/
+    --button-sm-font-size: 0.85rem;
+    --button-sm-padding: 0 1rem;
+    --button-sm-border-radius: 0.6rem;
+    --button-sm-height: 2.25rem;
+
+    /*****************************************************************************   
+    * Button base
+    ******************************************************************************/
+    --button-base-font-size: 0.9rem;
+    --button-base-padding: 0 1rem;
+    --button-base-border-radius: 0.6rem;
+    --button-base-height: 2.5rem;
+
+    /*****************************************************************************   
+    * Button lg
+    ******************************************************************************/
+    --button-lg-font-size: 0.95rem;
+    --button-lg-padding: 0 1.25rem;
+    --button-lg-border-radius: 0.6rem;
+    --button-lg-height: 2.75rem;
+
+    /*****************************************************************************   
+    * Button xl
+    ******************************************************************************/
+    --button-xl-font-size: 1rem;
+    --button-xl-padding: 0 1.5rem;
+    --button-xl-border-radius: 0.6rem;
+    --button-xl-height: 3rem;
+}
+
+.hf-button {
+    font-weight: var(--button-font-weight);
+}
+
+.hf-button-shadow {
+    box-shadow: var(--button-box-shadow);
+}
+
+.hf-button-shaded {
+    background-image: var(--elevation-4);
+}
+
+/*****************************************************************************   
+* Button
+******************************************************************************/
+.hf-button-xs {
+    font-size: var(--button-xs-font-size);
+    padding: var(--button-xs-padding);
+    border-radius: var(--button-xs-border-radius);
+    height: var(--button-xs-height);
+}
+
+.hf-button-sm {
+    font-size: var(--button-sm-font-size);
+    padding: var(--button-sm-padding);
+    border-radius: var(--button-sm-border-radius);
+    height: var(--button-sm-height);
+}
+
+.hf-button-base {
+    font-size: var(--button-base-font-size);
+    padding: var(--button-base-padding);
+    border-radius: var(--button-base-border-radius);
+    height: var(--button-base-height);
+}
+
+.hf-button-lg {
+    font-size: var(--button-lg-font-size);
+    padding: var(--button-lg-padding);
+    border-radius: var(--button-lg-border-radius);
+    height: var(--button-lg-height);
+}
+
+.hf-button-xl {
+    font-size: var(--button-xl-font-size);
+    padding: var(--button-xl-padding);
+    border-radius: var(--button-sm-border-radius);
+    height: var(--button-xl-height);
+}
+
+/*****************************************************************************   
+* IconButton
+******************************************************************************/
+.hf-icon-button-xs {
+    font-size: var(--button-xs-font-size);
+    height: var(--button-xs-height);
+    width: var(--button-xs-height);
+    border-radius: var(--button-xs-border-radius);
+}
+
+.hf-icon-button-sm {
+    font-size: var(--button-sm-font-size);
+    height: var(--button-sm-height);
+    width: var(--button-sm-height);
+    border-radius: var(--button-sm-border-radius);
+}
+
+.hf-icon-button-base {
+    font-size: var(--button-base-font-size);
+    height: var(--button-base-height);
+    width: var(--button-base-height);
+    border-radius: var(--button-base-border-radius);
+}
+
+.hf-icon-button-lg {
+    font-size: var(--button-lg-font-size);
+    height: var(--button-lg-height);
+    width: var(--button-lg-height);
+    border-radius: var(--button-lg-border-radius);
+}
+
+.hf-icon-button-xl {
+    font-size: var(--button-xl-font-size);
+    height: var(--button-xl-height);
+    width: var(--button-xl-height);
+    border-radius: var(--button-xl-border-radius);
+}
+
+/*****************************************************************************   
+* FloatingButton
+******************************************************************************/
+.hf-floating-button-xs {
+    font-size: var(--button-xs-font-size);
+    height: var(--button-xs-height);
+    width: var(--button-xs-height);
+}
+
+.hf-floating-button-sm {
+    font-size: var(--button-sm-font-size);
+    height: var(--button-sm-height);
+    width: var(--button-sm-height);
+}
+
+.hf-floating-button-base {
+    font-size: var(--button-base-font-size);
+    height: var(--button-base-height);
+    width: var(--button-base-height);
+}
+
+.hf-floating-button-lg {
+    font-size: var(--button-lg-font-size);
+    height: var(--button-lg-height);
+    width: var(--button-lg-height);
+}
+
+.hf-floating-button-xl {
+    font-size: var(--button-xl-font-size);
+    height: var(--button-xl-height);
+    width: var(--button-xl-height);
+}

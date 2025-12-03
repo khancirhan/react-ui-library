@@ -1,0 +1,13 @@
+{
+    "name": "@repo/tailwind-config",
+    "version": "0.0.0",
+    "private": true,
+    "license": "MIT",
+    "publishConfig": {
+        "access": "public"
+    },
+    "exports": {
+        "./style.css": "./style.css",
+        "./postcss.config.mjs": "./postcss.config.mjs"
+    }
+}

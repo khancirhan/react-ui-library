@@ -1,0 +1,26 @@
+@import '@repo/tailwind-config/style.css';
+@source "./";
+
+:root {
+    /*****************************************************************************   
+    * Avatar 
+    ******************************************************************************/
+    --avatar-background-color: var(--color-primary);
+    --avatar-color: var(--color-primary-contrast);
+    --avatar-font-weight: 500;
+
+    /*****************************************************************************   
+    * AvatarGroup 
+    ******************************************************************************/
+    --avatar-group-border: 2px solid var(--color-card);
+}
+
+.hf-avatar {
+    font-weight: var(--avatar-font-weight);
+    color: var(--avatar-color);
+    background-color: var(--avatar-background-color);
+}
+
+.hf-avatar-group {
+    border: var(--avatar-group-border);
+}
