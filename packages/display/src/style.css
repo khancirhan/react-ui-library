@@ -1,4 +1,5 @@
-@import '@repo/tailwind-config/style.css';
+@import "@repo/tailwind-config/style.css";
+
 @source "./";
 
 :root {
@@ -23,4 +24,82 @@
 
 .hf-avatar-group {
     border: var(--avatar-group-border);
+}
+
+.shaded-elevation {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.05)
+    );
+}
+
+/******************************************************************************
+ * TABLE — converted from SCSS to pure CSS so it works everywhere
+ ******************************************************************************/
+
+/* Base table container */
+.app-table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* Rounded corners — header */
+.app-thead .app-tr:first-child .app-th:first-child {
+    border-top-left-radius: 0.5rem; /* rounded-tl-lg */
+}
+
+.app-thead .app-tr:first-child .app-th:last-child {
+    border-top-right-radius: 0.5rem; /* rounded-tr-lg */
+}
+
+/* Rounded corners — body */
+.app-tbody .app-tr:last-child .app-td:first-child {
+    border-bottom-left-radius: 0.5rem; /* rounded-bl-lg */
+}
+
+.app-tbody .app-tr:last-child .app-td:last-child {
+    border-bottom-right-radius: 0.5rem; /* rounded-br-lg */
+}
+
+/******************************************************************************
+ * TABLE VARIANTS — PURE CSS (NO @apply)
+ ******************************************************************************/
+
+/* ===================== DEFAULT BORDER STYLE ====================== */
+.table-default .app-thead .app-th {
+    border-bottom: 1px solid var(--color-grayscale-50);
+}
+
+/* ===================== DIVIDER STYLE ====================== */
+.table-divider .app-th,
+.table-divider .app-td {
+    border-bottom: 1px solid var(--color-grayscale-50);
+}
+
+.table-divider .app-tbody .app-tr:last-child .app-td {
+    border-bottom: none;
+}
+
+/* ===================== FULL BORDER STYLE ====================== */
+.table-bordered .app-thead .app-th {
+    border-left: 1px solid var(--color-grayscale-50);
+}
+
+.table-bordered .app-thead .app-th:first-child {
+    border-left: none;
+}
+
+.table-bordered .app-tbody .app-td {
+    border-top: 1px solid var(--color-grayscale-50);
+    border-left: 1px solid var(--color-grayscale-50);
+}
+
+.table-bordered .app-tbody .app-td:first-child {
+    border-left: none;
+}
+
+/* ===================== HOVER STATE ====================== */
+.table-hover .app-tbody .app-tr:not(.no-hover):hover .app-td {
+    background-color: var(--color-grayscale-50);
+    cursor: pointer;
 }

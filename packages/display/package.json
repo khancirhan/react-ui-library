@@ -5,6 +5,12 @@
     "exports": {
         ".": "./src/index.ts",
         "./avatar": "./src/avatar/index.ts",
+        "./chip": "./src/chip/index.ts",
+        "./badge": "./src/badge/index.ts",
+        "./divider": "./src/divider/index.ts",
+        "./list": "./src/list/index.ts",
+        "./table": "./src/table/index.ts",
+        "./tooltip": "./src/tooltip/index.ts",
         "./style.css": "./src/style.css"
     },
     "scripts": {
@@ -14,8 +20,8 @@
     },
     "devDependencies": {
         "@repo/eslint-config": "*",
-        "@repo/typescript-config": "*",
         "@repo/tailwind-config": "*",
+        "@repo/typescript-config": "*",
         "@types/node": "^22.15.3",
         "@types/react": "19.2.2",
         "@types/react-dom": "19.2.2",
@@ -23,7 +29,9 @@
         "typescript": "5.9.2"
     },
     "dependencies": {
+        "@floating-ui/react": "^0.27.16",
         "react": "^19.2.0",
-        "react-dom": "^19.2.0"
+        "react-dom": "^19.2.0",
+        "react-syntax-highlighter": "^16.1.0"
     }
 }

@@ -1,6 +1,9 @@
-@import '@repo/tailwind-config/style.css';
+/* @import "@repo/tailwind-config/style.css"; */
 
-@import '@repo/display/style.css';
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+@import "@repo/display/style.css";
 
 :root {
     --background: #ffffff;
